@@ -18,4 +18,4 @@ Additional work includes an interactive data visualization dashboard, a browser-
 
 ## Contact
 
-Connect with me on [LinkedIn](https://www.linkedin.com/in/hasan-sohail-09455b456/) or via the contact details on my CV.
+Connect with me on [LinkedIn](https://www.linkedin.com/in/hs6607) or via the contact details on my CV.
