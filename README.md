@@ -1,6 +1,6 @@
 # Hasan Sohail
 
-Final-year BSc Computer Science student building practical software in C++, JavaScript, Node.js, SQL, and Python.
+BSc Computer Science student building practical software in C++, JavaScript, Node.js, SQL, and Python.
 
 ## What I build
 
@@ -8,7 +8,7 @@ Final-year BSc Computer Science student building practical software in C++, Java
 - **[Event Booking Platform](https://github.com/hs6607/event-booking-platform)** - Express/EJS/SQLite web application with attendee and organiser workflows, normalized data design, and booking management.
 - **[Graphics Image Processor](https://github.com/hs6607/graphics-image-processor)** - p5.js image processing and panoramic stitching application using pixel manipulation and convolution filters.
 
-Additional work includes an interactive data visualization dashboard, a browser based 2D platformer, and a data driven web experience about the history of the internet in Singapore.
+Additional work includes an interactive data visualization dashboard, a browser-based 2D platformer, and a data-driven web application.
 
 ## Skills
 
@@ -18,4 +18,4 @@ Additional work includes an interactive data visualization dashboard, a browser 
 
 ## Contact
 
-For contact details, use the email and LinkedIn links on my CV.
+Connect with me on [LinkedIn](https://www.linkedin.com/in/hasan-sohail-09455b456/) or via the contact details on my CV.
